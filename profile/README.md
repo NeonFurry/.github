@@ -13,7 +13,7 @@
 
 ## Ссылки
 
-- Steam Workshop — [профиль](https://steamcommunity.com/id/)
+- Steam Workshop — [профиль](https://steamcommunity.com/id/DarkDarkFurry/)
 - Telegram — [@NeonFurry](https://t.me/NeonFurry)
 
 ## Установка
